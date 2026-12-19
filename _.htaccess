@@ -1,0 +1,3 @@
+<Files "dat.db">
+  Require all denied
+</Files>
